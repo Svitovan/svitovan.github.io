@@ -1,5 +1,5 @@
 # Aleš Janáček
-**Frontendový vývojář | JavaScript, TypeScript, React a Astro**
+**Full-Stack webový vývojář | TypeScript, React, Astro a Supabase**
 
 Praha, Česká republika · čeština C1 · angličtina C1
 
@@ -11,11 +11,11 @@ Praha, Česká republika · čeština C1 · angličtina C1
 
 ## Profesní profil
 
-Jsem frontendový vývojář s více než šesti lety komerční praxe ve vývoji firemních webů, interních aplikací a automatizací pracovních postupů. V Euro-Center jsem převedl firemní web na Astro a vytvořil systém evidence majetku, který využívá 12 poboček v různých zemích. Vyvíjím také CupHere, aplikaci v Reactu a TypeScriptu s geolokací a aktualizacemi v reálném čase, kde využívám AI kódovací agenty a automatizované workflow pro zrychlení dodávky od architektury až po nasazení.
+Jsem full-stack webový vývojář s více než šesti lety komerční praxe ve vývoji firemních webů, interních aplikací, webových aplikací napojených na databázi a automatizací pracovních postupů. V Euro-Center jsem převedl firemní web na Astro a vytvořil systém evidence majetku, který využívá 12 poboček v různých zemích. Vyvíjím také CupHere, aplikaci v Reactu a TypeScriptu s geolokací a aktualizacemi v reálném čase, kde využívám AI kódovací agenty a automatizované workflow pro zrychlení dodávky od architektury až po nasazení.
 
 ## Pracovní zkušenosti
 
-### Frontendový vývojář · Euro-Center Holding SE
+### IT specialista – Frontendový vývojář · Euro-Center Holding SE
 *2020 – současnost | Praha, Česká republika*
 - Migrace firemního webu ([euro-center.com](https://www.euro-center.com)) do Astro, se správou verzí v Azure Repos a automatizovaným nasazením přes Azure Pipelines do Azure Static Web Apps.
 - Přepracování interaktivní mapy sítě v čistém JavaScriptu jako náhrady za plugin WordPressu; mapa zobrazuje pobočky a počty poskytovatelů zdravotní péče podle zemí.

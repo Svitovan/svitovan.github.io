@@ -6,7 +6,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aleš_Janáček-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajanacek/)
 [![Location](https://img.shields.io/badge/Location-Prague,_Czech_Republic-6c6262?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/place/Prague)
 
-Personal website and curriculum vitae of **Aleš Janáček**, Frontend Developer (**JavaScript, TypeScript, React & Astro**) with 6+ years of commercial experience building corporate websites, internal applications, and workflow automations. Based in Prague, Czech Republic (Czech C1 · English C1).
+Personal website and curriculum vitae of **Aleš Janáček**, Full-Stack Web Developer (**TypeScript, React, Astro & Supabase**) with 6+ years of commercial experience building corporate websites, internal applications, database-backed web apps, and workflow automations. Based in Prague, Czech Republic (Czech C1 · English C1).
 
 ---
 

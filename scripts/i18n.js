@@ -8,12 +8,12 @@
     const translations = {
         en: {
             // Page Meta
-            meta_title: 'Aleš Janáček — Frontend & Web Developer',
-            meta_desc: 'Aleš Janáček — Frontend & Web Developer with 6+ years of commercial experience in JavaScript, Astro, corporate web platforms, and enterprise automation. Based in Prague.',
+            meta_title: 'Aleš Janáček — Full-Stack Web Developer',
+            meta_desc: 'Aleš Janáček — Full-Stack Web Developer with 6+ years of commercial experience in TypeScript, React, Astro, Supabase, Docker, and corporate web platforms. Based in Prague.',
 
             // Profile Header
             profile_kicker: 'Curriculum Vitae',
-            profile_role: 'Frontend Developer | JavaScript, TypeScript, React & Astro',
+            profile_role: 'Full-Stack Web Developer | TypeScript, React, Astro & Supabase',
             profile_location: 'Prague, Czech Republic · Czech C1 · English C1',
             download_cv: 'Download CV (EN)',
             download_cv_title: 'Download the English CV (PDF)',
@@ -36,7 +36,7 @@
 
             // Section 01: Summary
             summary_title: 'Professional summary',
-            summary_lead: 'Frontend developer with 6+ years of commercial experience building corporate websites, internal applications, and workflow automations.',
+            summary_lead: 'Full-stack web developer with 6+ years of commercial experience building corporate websites, internal applications, database-backed web apps, and workflow automations.',
             summary_p2: 'At Euro-Center, I migrated the corporate website to Astro and built an inventory system used across 12 international offices.',
             summary_p3: 'I’m also building CupHere, a React and TypeScript app using geolocation and real-time updates, where I leverage AI coding agents and automated workflows to accelerate end-to-end delivery from architecture to deployment.',
 
@@ -52,7 +52,7 @@
 
             // Section 03: Experience
             experience_title: 'Work experience',
-            exp1_role: 'Frontend Developer',
+            exp1_role: 'IT Specialist – Frontend Developer',
             exp1_date: '2020–Present<br />Prague, Czech Republic',
             exp1_b1: 'Migrated the corporate website (<a href="https://www.euro-center.com" target="_blank" rel="noreferrer">euro-center.com</a>) to <strong>Astro</strong>, with source control in <strong>Azure Repos</strong> and automated deployment through <strong>Azure Pipelines</strong> to <strong>Azure Static Web Apps</strong>.',
             exp1_map: 'Rebuilt the interactive network map in vanilla JavaScript, replacing a WordPress plugin and displaying office locations and medical provider counts by country.',
@@ -131,19 +131,19 @@
             details_licence: 'Driving licence: Category B',
 
             // Footer & Toast
-            footer_text: 'Aleš Janáček · Frontend & Web Developer · Prague',
+            footer_text: 'Aleš Janáček · Full-Stack Web Developer · Prague',
             toast_copied: 'Copied to clipboard!',
             toast_copied_prefix: 'Copied: '
         },
 
         cs: {
             // Page Meta
-            meta_title: 'Aleš Janáček — Frontend & Web Developer',
-            meta_desc: 'Aleš Janáček — Frontend & Web Developer s více než 6 lety komerčních zkušeností s JavaScriptem, Astro, firemními webovými platformami a podnikovou automatizací. Praha.',
+            meta_title: 'Aleš Janáček — Full-Stack Web Developer',
+            meta_desc: 'Aleš Janáček — Full-Stack webový vývojář s více než 6 lety komerčních zkušeností s TypeScriptem, Reactem, Astro, Supabase, Dockerem a firemními webovými platformami. Praha.',
 
             // Profile Header
             profile_kicker: 'Životopis',
-            profile_role: 'Frontendový vývojář | JavaScript, TypeScript, React a Astro',
+            profile_role: 'Full-Stack webový vývojář | TypeScript, React, Astro a Supabase',
             profile_location: 'Praha, Česká republika · čeština C1 · angličtina C1',
             download_cv: 'Stáhnout CV (CS)',
             download_cv_title: 'Stáhnout český životopis (PDF)',
@@ -166,7 +166,7 @@
 
             // Section 01: Summary
             summary_title: 'Profesní profil',
-            summary_lead: 'Jsem frontendový vývojář s více než šesti lety komerční praxe ve vývoji firemních webů, interních aplikací a automatizací pracovních postupů.',
+            summary_lead: 'Jsem full-stack webový vývojář s více než šesti lety komerční praxe ve vývoji firemních webů, interních aplikací, webových aplikací napojených na databázi a automatizací pracovních postupů.',
             summary_p2: 'V Euro-Center jsem převedl firemní web na Astro a vytvořil systém evidence majetku, který využívá 12 poboček v různých zemích.',
             summary_p3: 'Vyvíjím také CupHere, aplikaci v Reactu a TypeScriptu s geolokací a aktualizacemi v reálném čase, kde využívám AI kódovací agenty a automatizované workflow pro zrychlení dodávky od architektury až po nasazení.',
 
@@ -182,7 +182,7 @@
 
             // Section 03: Experience
             experience_title: 'Pracovní zkušenosti',
-            exp1_role: 'Frontendový vývojář',
+            exp1_role: 'IT specialista – Frontendový vývojář',
             exp1_date: '2020–současnost<br />Praha, Česká republika',
             exp1_b1: 'Migrace firemního webu (<a href="https://www.euro-center.com" target="_blank" rel="noreferrer">euro-center.com</a>) do <strong>Astro</strong>, se správou verzí v <strong>Azure Repos</strong> a automatizovaným nasazením přes <strong>Azure Pipelines</strong> do <strong>Azure Static Web Apps</strong>.',
             exp1_map: 'Přepracování interaktivní mapy sítě v čistém JavaScriptu jako náhrady za plugin WordPressu; mapa zobrazuje pobočky a počty poskytovatelů zdravotní péče podle zemí.',
@@ -261,7 +261,7 @@
             details_licence: 'Řidičský průkaz: skupina B',
 
             // Footer & Toast
-            footer_text: 'Aleš Janáček · Frontend & Web Developer · Praha',
+            footer_text: 'Aleš Janáček · Full-Stack Web Developer · Praha',
             toast_copied: 'Zkopírováno do schránky!',
             toast_copied_prefix: 'Zkopírováno: '
         }
