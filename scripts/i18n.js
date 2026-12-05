@@ -36,10 +36,8 @@
 
             // Section 01: Summary
             summary_title: 'Professional summary',
-            summary_lead: 'Frontend developer with 6+ years of commercial experience building corporate websites and internal applications.',
             summary_lead: 'Frontend developer with 6+ years of commercial experience building corporate websites, internal applications, and workflow automations.',
             summary_p2: 'At Euro-Center, I migrated the corporate website to Astro and built an inventory system used across 12 international offices.',
-            summary_p3: 'I’m also building CupHere, a React and TypeScript app that uses geolocation to show nearby coffee meetups and updates the list in real time.',
             summary_p3: 'I’m also building CupHere, a React and TypeScript app using geolocation and real-time updates, where I leverage AI coding agents and automated workflows to accelerate end-to-end delivery from architecture to deployment.',
 
             // Section 02: Skills
@@ -107,7 +105,6 @@
             proj2_mockup_title: 'Visit achatina.com.ua (opens in new tab)',
 
             cuphere_type: 'Independent product · Public release coming soon',
-            cuphere_summary: "Built a location-based web app for finding and coordinating nearby coffee meetups. Integrated geolocation, Supabase Auth and real-time meeting updates, and automated deployment with GitHub Actions.",
             cuphere_summary: 'Built a location-based web app for finding and coordinating nearby coffee meetups. Integrated geolocation, Supabase Auth, real-time meeting updates, and automated deployment with GitHub Actions. Applied AI coding agents (Antigravity, Codex, Claude Code) across prototyping, refactoring, and test/output validation to deliver full-stack features solo.',
             cuphere_link: 'Pre-launch landing page',
 
@@ -169,10 +166,8 @@
 
             // Section 01: Summary
             summary_title: 'Profesní profil',
-            summary_lead: 'Jsem frontendový vývojář s více než šesti lety komerční praxe ve vývoji firemních webů a interních aplikací.',
             summary_lead: 'Jsem frontendový vývojář s více než šesti lety komerční praxe ve vývoji firemních webů, interních aplikací a automatizací pracovních postupů.',
             summary_p2: 'V Euro-Center jsem převedl firemní web na Astro a vytvořil systém evidence majetku, který využívá 12 poboček v různých zemích.',
-            summary_p3: 'Vyvíjím také CupHere, aplikaci v Reactu a TypeScriptu, která pomocí geolokace zobrazuje setkání u kávy v okolí a aktualizuje jejich seznam v reálném čase.',
             summary_p3: 'Vyvíjím také CupHere, aplikaci v Reactu a TypeScriptu s geolokací a aktualizacemi v reálném čase, kde využívám AI kódovací agenty a automatizované workflow pro zrychlení dodávky od architektury až po nasazení.',
 
             // Section 02: Skills
@@ -187,12 +182,12 @@
 
             // Section 03: Experience
             experience_title: 'Pracovní zkušenosti',
-            exp1_role: 'Frontend Developer',
+            exp1_role: 'Frontendový vývojář',
             exp1_date: '2020–současnost<br />Praha, Česká republika',
             exp1_b1: 'Migrace firemního webu (<a href="https://www.euro-center.com" target="_blank" rel="noreferrer">euro-center.com</a>) do <strong>Astro</strong>, se správou verzí v <strong>Azure Repos</strong> a automatizovaným nasazením přes <strong>Azure Pipelines</strong> do <strong>Azure Static Web Apps</strong>.',
-            exp1_map: 'Přepracoval jsem interaktivní mapu sítě v čistém JavaScriptu jako náhradu za plugin WordPressu. Mapa zobrazuje pobočky a počty poskytovatelů zdravotní péče podle zemí.',
+            exp1_map: 'Přepracování interaktivní mapy sítě v čistém JavaScriptu jako náhrady za plugin WordPressu; mapa zobrazuje pobočky a počty poskytovatelů zdravotní péče podle zemí.',
             exp1_b2: 'Dosažení skóre PageSpeed Insights pro desktop: <strong>98 Performance</strong>, <strong>97 Accessibility</strong>, <strong>96 Best Practices</strong> a <strong>100 SEO</strong> u nového webu v Astro.',
-            exp1_b3: 'Nasadil jsem firemní web ve WordPressu v kontejnerech Dockeru na vyhrazeném linuxovém serveru v DMZ, migroval ho mezi servery a zajišťoval jeho provoz.',
+            exp1_b3: 'Nasazení firemního webu ve WordPressu v kontejnerech Dockeru na vyhrazeném linuxovém serveru v DMZ, migrace mezi servery a správa provozu.',
             exp1_b4: 'Vývoj a nasazení globálního systému evidence majetku (Global Inventory) na SharePointu, využívaného operativními týmy ve 12 zahraničních pobočkách.',
             exp1_b5: 'Tvorba interaktivních interních rozhraní v JavaScriptu, HTML a CSS pro zaměstnance spravující obchodní data, reporting a provozní záznamy.',
             exp1_b6: 'Automatizace onboardingu zaměstnanců, administrativních procesů a provozních požadavků pomocí integrace Power Automate a SharePointu.',
@@ -202,7 +197,7 @@
             exp2_date: '2018–2020<br />Praha, Česká republika',
             exp2_b1: 'Poskytování technické podpory pro podnikový software 1C, analýza komplexních uživatelských problémů a zajištění každodenní stability systému.',
 
-            exp3_role: 'Junior Frontend Developer',
+            exp3_role: 'Juniorní frontendový vývojář',
             exp3_date: '2017–2018<br />Praha, Česká republika',
             exp3_b1: 'Podpora vývoje webových aplikací s využitím JavaScriptu, HTML, CSS a SQL; práce na implementaci uživatelského rozhraní a integraci databází.',
 
@@ -240,7 +235,6 @@
             proj2_mockup_title: 'Navštívit achatina.com.ua (otevře se v nové záložce)',
 
             cuphere_type: 'Vlastní produkt · Veřejné spuštění se blíží',
-            cuphere_summary: "Vytvořil jsem aplikaci pro vyhledávání a koordinaci setkání u kávy v okolí. Integroval jsem geolokaci, Supabase Auth a aktualizace setkání v reálném čase a automatizoval nasazování pomocí GitHub Actions.",
             cuphere_summary: 'Vytvořil jsem aplikaci pro vyhledávání a koordinaci setkání u kávy v okolí. Integroval jsem geolokaci, Supabase Auth, aktualizace setkání v reálném čase a automatizoval nasazování pomocí GitHub Actions. Při samostatném vývoji full-stack funkcí jsem využíval AI kódovací agenty (Antigravity, Codex, Claude Code) napříč prototypováním, refaktoringem a validací testů a výstupů.',
             cuphere_link: 'Stránka před spuštěním',
 

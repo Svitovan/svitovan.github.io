@@ -10,25 +10,25 @@
   <!-- Header -->
   <header class="cv-header">
     <h1>Aleš Janáček</h1>
-    <div class="headline">Frontend Developer | JavaScript, TypeScript, React &amp; Astro</div>
+    <p class="headline">Frontend Developer | JavaScript, TypeScript, React &amp; Astro</p>
     <div class="contact-bar">
       <span>Prague, Czech Republic · Czech C1 · English C1</span>
       <span>•</span>
-      <span>+420 776 677 173</span>
+      <a href="tel:+420776677173">+420 776 677 173</a>
       <span>•</span>
-      <span><a href="mailto:jana4ek@gmail.com">jana4ek@gmail.com</a></span>
+      <a href="mailto:jana4ek@gmail.com">jana4ek@gmail.com</a>
       <span>•</span>
-      <span><a href="https://www.linkedin.com/in/ajanacek/">linkedin.com/in/ajanacek</a></span>
+      <a href="https://www.linkedin.com/in/ajanacek/">linkedin.com/in/ajanacek</a>
       <span>•</span>
-      <span><a href="https://github.com/Svitovan">github.com/Svitovan</a></span>
+      <a href="https://github.com/Svitovan">github.com/Svitovan</a>
       <span>•</span>
-      <span><a href="https://svitovan.github.io">svitovan.github.io</a></span>
+      <a href="https://svitovan.github.io">svitovan.github.io</a>
     </div>
   </header>
 
   <!-- Professional Summary -->
   <section class="section">
-    <div class="section-title">Professional Summary</div>
+    <h2 class="section-title">Professional Summary</h2>
     <p class="summary-text">
       Frontend developer with 6+ years of commercial experience building corporate websites, internal applications, and workflow automations. At Euro-Center, I migrated the corporate website to Astro and built an inventory system used across 12 international offices. I’m also building CupHere, a React and TypeScript app using geolocation and real-time updates, where I leverage AI coding agents and automated workflows to accelerate end-to-end delivery from architecture to deployment.
     </p>
@@ -36,7 +36,7 @@
 
   <!-- Work Experience -->
   <section class="section">
-    <div class="section-title">Work Experience</div>
+    <h2 class="section-title">Work Experience</h2>
 
     <article class="job-block">
       <div class="job-header">
@@ -46,13 +46,13 @@
         <div class="job-meta">2020 – Present | Prague, Czech Republic</div>
       </div>
       <ul class="job-bullets">
-        <li>Migrated the corporate website (<strong>euro-center.com</strong>) to <strong>Astro</strong>, with source control in <strong>Azure Repos</strong> and automated deployment through <strong>Azure Pipelines</strong> to <strong>Azure Static Web Apps</strong>.</li>
+        <li>Migrated the corporate website (<a href="https://www.euro-center.com">euro-center.com</a>) to <strong>Astro</strong>, with source control in <strong>Azure Repos</strong> and automated deployment through <strong>Azure Pipelines</strong> to <strong>Azure Static Web Apps</strong>.</li>
         <li>Rebuilt the interactive network map in vanilla JavaScript, replacing a WordPress plugin and displaying office locations and medical provider counts by country.</li>
         <li>Achieved desktop PageSpeed Insights scores of <strong>98 Performance</strong>, <strong>97 Accessibility</strong>, <strong>96 Best Practices</strong>, and <strong>100 SEO</strong> for the new Astro website.</li>
         <li>Containerized the corporate WordPress site with Docker on a dedicated Linux server in the DMZ, migrated it between servers, and maintained the hosting environment.</li>
         <li>Developed and deployed a SharePoint-based Global Inventory system adopted by operational teams across 12 international offices.</li>
-        <li>Built interactive internal interfaces with JavaScript, HTML, and CSS for corporate employees managing business data and operational reporting.</li>
-        <li>Automated onboarding, administrative forms, and business workflows using Power Automate and SharePoint integration.</li>
+        <li>Built interactive internal interfaces with JavaScript, HTML, and CSS for corporate employees managing business data, reporting, and operational records.</li>
+        <li>Automated employee onboarding, administrative workflows, and operational requests using Power Automate and SharePoint integration.</li>
         <li>Administered Azure environments and executed SQL queries for business data operations.</li>
       </ul>
       <div class="job-tech">
@@ -68,7 +68,7 @@
         <div class="job-meta">2018 – 2020 | Prague, Czech Republic</div>
       </div>
       <ul class="job-bullets">
-        <li>Provided technical support for 1C enterprise business software, investigated complex user issues, and ensured continuous system reliability.</li>
+        <li>Provided technical support for 1C business software, investigated complex user issues, and ensured day-to-day software stability.</li>
       </ul>
     </article>
 
@@ -80,7 +80,7 @@
         <div class="job-meta">2017 – 2018 | Prague, Czech Republic</div>
       </div>
       <ul class="job-bullets">
-        <li>Supported web application development using JavaScript, HTML, CSS, and SQL; implemented user interface components and database query tasks.</li>
+        <li>Supported web application development using JavaScript, HTML, CSS, and SQL; worked on UI implementation and database integration tasks.</li>
       </ul>
     </article>
 
@@ -92,80 +92,78 @@
         <div class="job-meta">2008 – 2017</div>
       </div>
       <ul class="job-bullets">
-        <li>Led Auction House Kleynod as Chief Executive and Expert, coordinated UEFA Euro 2012 preparations for the Kyiv City Administration, worked in retail sales at the Official Ferrari Store, and provided technical support at Apple.</li>
+        <li>Led Auction House “Kleynod” as Chief Executive &amp; Expert, coordinated UEFA Euro 2012 preparations as Chief Specialist at the Kyiv City State Administration, worked in retail sales at the Official Ferrari Store, and provided technical support at Apple.</li>
       </ul>
     </article>
   </section>
 
   <!-- Selected Web Projects -->
   <section class="section">
-    <div class="section-title">Selected Web Projects</div>
+    <h2 class="section-title">Selected Web Projects</h2>
 
-    <div class="project-block">
+    <article class="project-block">
       <div class="project-header">
         <span class="project-title">CupHere | Independent React &amp; TypeScript project</span>
-        <a class="project-link" href="https://cuphere.com">Pre-launch landing page</a>
+        <span class="project-links"><a class="project-link" href="https://cuphere.com">Pre-launch landing page ↗</a></span>
       </div>
       <p class="project-desc">
         Built a location-based web app for finding and coordinating nearby coffee meetups. Integrated geolocation, Supabase Auth, real-time meeting updates, and automated deployment with GitHub Actions. Applied AI coding agents (Antigravity, Codex, Claude Code) across prototyping, refactoring, and test/output validation to deliver full-stack features solo.
-        <br><em>React · TypeScript · TanStack Query · Supabase · PostgreSQL</em>
+        <br><em>React · TypeScript · Vite · React Hook Form · TanStack Query · Supabase · PostgreSQL · Supabase Auth · Realtime · RLS · PWA / Workbox · GitHub Actions · Hetzner</em>
       </p>
-    </div>
+    </article>
 
-    <div class="project-block">
+    <article class="project-block">
       <div class="project-header">
-        <span class="project-title">Euro-Center — Corporate Cloud Modernization</span>
-        <a class="project-link" href="https://www.euro-center.com">euro-center.com ↗</a>
+        <span class="project-title">Euro-Center — Corporate Website Modernization</span>
+        <span class="project-links"><a class="project-link" href="https://www.euro-center.com">euro-center.com ↗</a> · <a class="project-link" href="https://www.euro-center.com/#our-offices">Explore the map ↗</a></span>
       </div>
       <p class="project-desc">
-        Re-architected the corporate web platform from a dedicated Dockerized WordPress setup to an Astro website deployed automatically through Azure Pipelines to Azure Static Web Apps, improving performance, security, and maintainability.
+        Re-architected the corporate web platform from Dockerized WordPress to Astro with automated deployment to Azure Static Web Apps via Azure Pipelines. Rebuilt the interactive map in vanilla JavaScript (Euro-Center Network &amp; Medical Network), replacing a WordPress plugin.
         <br><em>Tech: Astro, Azure Repos, Azure Pipelines, Azure Static Web Apps, Docker, JavaScript, WordPress.</em>
       </p>
-    </div>
+    </article>
 
-
-
-    <div class="project-block">
+    <article class="project-block">
       <div class="project-header">
-        <span class="project-title">Gym Tracker · Strength Training PWA</span>
-        <a class="project-link" href="https://github.com/Svitovan/gym-tracker">GitHub</a>
+        <span class="project-title">Gym Tracker · Strength-Training PWA</span>
+        <span class="project-links"><a class="project-link" href="https://strong-sable-3c4cb9.netlify.app/">Open demo ↗</a> · <a class="project-link" href="https://github.com/Svitovan/gym-tracker">GitHub ↗</a></span>
       </div>
       <p class="project-desc">
-        Built a mobile-first app for logging sets, weights, and reps, with a rest timer. IndexedDB saves the active workout so users can resume after a reload. A service worker caches app files for offline use.
+        Built a mobile-first strength-training app for logging sets, weights, and reps, tracking workout history, and starting a rest timer after each set. IndexedDB saves the active workout and timer end time so users can resume after reloading; a service worker caches app files for offline use.
         <br><em>Tech: TypeScript, Vite, IndexedDB, Service Worker.</em>
       </p>
-    </div>
+    </article>
 
-    <div class="project-block">
+    <article class="project-block">
       <div class="project-header">
         <span class="project-title">Achatina — Specialized E-Commerce Platform</span>
-        <a class="project-link" href="https://www.achatina.com.ua">achatina.com.ua ↗</a>
+        <span class="project-links"><a class="project-link" href="https://www.achatina.com.ua">achatina.com.ua ↗</a></span>
       </div>
       <p class="project-desc">
-        Engineered responsive B2C e-commerce platform for an exotic pet and terrarium supply business. Built dynamic product catalog navigation, species filtering, rich media lightbox galleries, and custom order inquiry forms with client-side validation.
-        <br><em>Tech: JavaScript, E-Commerce UX, WordPress, HTML5, CSS3, Filtering.</em>
+        Designed and engineered a responsive B2C e-commerce platform for an exotic snail breeding and terrarium supply business. Built dynamic product catalog navigation, species category filtering, interactive media galleries, mobile-friendly order inquiry workflows, and client-side form validation.
+        <br><em>Tech: JavaScript, E-Commerce UX, Catalog &amp; Filtering, WordPress / CMS, HTML5 / CSS3.</em>
       </p>
-    </div>
+    </article>
   </section>
 
   <!-- Technical Skills -->
   <section class="section">
-    <div class="section-title">Technical Skills</div>
+    <h2 class="section-title">Technical Skills</h2>
     <table class="skills-table">
       <tr>
-        <td class="cat">Frontend:</td>
+        <th class="cat" scope="row">Frontend:</th>
         <td class="val">React, TypeScript, JavaScript (ES6+), TanStack Query, Astro, HTML5, CSS3, Tailwind CSS, Bootstrap, WordPress, jQuery</td>
       </tr>
       <tr>
-        <td class="cat">Backend &amp; Data:</td>
+        <th class="cat" scope="row">Backend &amp; Data:</th>
         <td class="val">Supabase, PostgreSQL, REST APIs, SQL, SharePoint</td>
       </tr>
       <tr>
-        <td class="cat">DevOps &amp; Cloud:</td>
+        <th class="cat" scope="row">DevOps &amp; Infrastructure:</th>
         <td class="val">Git, GitHub Actions, Docker, Linux, Bash, Azure Repos, Azure Pipelines, Azure Static Web Apps, PowerShell</td>
       </tr>
       <tr>
-        <td class="cat">AI &amp; Automation:</td>
+        <th class="cat" scope="row">AI &amp; Automation:</th>
         <td class="val">AI-assisted development (Antigravity, Codex, Claude Code), agentic coding workflows, prompt design &amp; output validation, Power Automate, SharePoint Workflows</td>
       </tr>
     </table>
@@ -173,21 +171,21 @@
 
   <!-- Education -->
   <section class="section">
-    <div class="section-title">Education</div>
-    <div class="edu-block">
+    <h2 class="section-title">Education</h2>
+    <article class="edu-block">
       <div>
         <div class="edu-title">Czech Technical University in Prague</div>
         <div class="edu-sub">Faculty of Nuclear Sciences and Physical Engineering · PhD studies in Mathematical Engineering</div>
       </div>
       <div class="edu-meta">2009 – 2011</div>
-    </div>
-    <div class="edu-block">
+    </article>
+    <article class="edu-block">
       <div>
         <div class="edu-title">National Technical University of Ukraine “Igor Sikorsky KPI”</div>
-        <div class="edu-sub">Faculty of Chemical Engineering · Master's Degree in Polymer Processing Technology<br>Diploma recognized by the University of Chemistry and Technology, Prague</div>
+        <div class="edu-sub">Faculty of Chemical Engineering · Master’s Degree in Polymer Processing Technology<br>Diploma recognized by the University of Chemistry and Technology, Prague</div>
       </div>
       <div class="edu-meta">2003 – 2009</div>
-    </div>
+    </article>
   </section>
 
   <section class="section">

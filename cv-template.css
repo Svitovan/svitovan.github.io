@@ -1,6 +1,6 @@
 @page {
   size: A4;
-  margin: 14mm 16mm 14mm 16mm;
+  margin: 12mm 15mm 12mm 15mm;
 }
 
 * {
@@ -9,8 +9,8 @@
 
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  font-size: 9.5pt;
-  line-height: 1.42;
+  font-size: 9.3pt;
+  line-height: 1.38;
   color: #1a1a1a;
   background: #ffffff;
   margin: 0;
@@ -21,8 +21,8 @@ body {
 .cv-header {
   text-align: center;
   border-bottom: 2px solid #222;
-  padding-bottom: 10pt;
-  margin-bottom: 12pt;
+  padding-bottom: 8pt;
+  margin-bottom: 10pt;
 }
 
 .cv-header h1 {
@@ -57,20 +57,20 @@ body {
 
 /* Section Styles */
 .section {
-  margin-bottom: 11pt;
+  margin-bottom: 9pt;
   break-inside: auto;
 }
 
 .section-title {
   break-after: avoid;
-  font-size: 10pt;
+  font-size: 9.8pt;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: #111;
   border-bottom: 1px solid #333;
   padding-bottom: 2pt;
-  margin: 0 0 6pt;
+  margin: 0 0 5pt;
 }
 
 /* Summary */
@@ -94,19 +94,20 @@ body {
 }
 
 .skills-table .cat {
-  width: 22%;
+  width: 25%;
+  padding-right: 8pt;
   font-weight: 700;
   color: #222;
 }
 
 .skills-table .val {
-  width: 78%;
+  width: 75%;
   color: #333;
 }
 
 /* Experience & Jobs */
 .job-block {
-  margin-bottom: 9pt;
+  margin-bottom: 7.5pt;
   break-inside: avoid;
 }
 
@@ -142,7 +143,7 @@ body {
 }
 
 .job-bullets li {
-  margin-bottom: 2.5pt;
+  margin-bottom: 2pt;
   text-align: justify;
 }
 
@@ -158,7 +159,7 @@ body {
 
 /* Projects */
 .project-block {
-  margin-bottom: 7pt;
+  margin-bottom: 6pt;
   break-inside: avoid;
 }
 
@@ -166,12 +167,19 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
+  gap: 8pt;
 }
 
 .project-title {
   font-size: 9.8pt;
   font-weight: 700;
   color: #111;
+}
+
+.project-links {
+  font-size: 8.6pt;
+  color: #444;
+  white-space: nowrap;
 }
 
 .project-link {

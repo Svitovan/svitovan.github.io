@@ -3,7 +3,7 @@
 
 Praha, Česká republika · čeština C1 · angličtina C1
 
-- +420 776 677 173
+- [+420 776 677 173](tel:+420776677173)
 - [jana4ek@gmail.com](mailto:jana4ek@gmail.com)
 - [linkedin.com/in/ajanacek](https://www.linkedin.com/in/ajanacek/)
 - [github.com/Svitovan](https://github.com/Svitovan)
@@ -16,79 +16,76 @@ Jsem frontendový vývojář s více než šesti lety komerční praxe ve vývoj
 ## Pracovní zkušenosti
 
 ### Frontendový vývojář · Euro-Center Holding SE
-*Od roku 2020 | Praha, Česká republika*
-- Převedl jsem firemní web (euro-center.com) na Astro. Zdrojový kód je v Azure Repos a web se automaticky nasazuje přes Azure Pipelines do Azure Static Web Apps.
-- Přepracoval jsem interaktivní mapu sítě v čistém JavaScriptu jako náhradu za plugin WordPressu. Mapa zobrazuje pobočky a počty poskytovatelů zdravotní péče podle zemí.
-- Nový web v testu PageSpeed Insights pro počítače dosáhl skóre 98 za výkon, 97 za přístupnost, 96 za osvědčené postupy a 100 za SEO.
-- Nasadil jsem firemní web ve WordPressu v kontejnerech Dockeru na vyhrazeném linuxovém serveru v DMZ, migroval ho mezi servery a zajišťoval jeho provoz.
-- Vyvinul a nasadil jsem systém evidence majetku (Global Inventory) na SharePointu, který využívají provozní týmy ve 12 pobočkách.
-- V JavaScriptu, HTML a CSS jsem vytvářel interní rozhraní pro práci s firemními daty a provozními výkazy.
-- Pomocí Power Automate a SharePointu jsem automatizoval nástup zaměstnanců, zpracování formulářů a další provozní postupy.
-- Spravoval jsem prostředí Azure a pracoval s podnikovými daty pomocí SQL dotazů.
+*2020 – současnost | Praha, Česká republika*
+- Migrace firemního webu ([euro-center.com](https://www.euro-center.com)) do Astro, se správou verzí v Azure Repos a automatizovaným nasazením přes Azure Pipelines do Azure Static Web Apps.
+- Přepracování interaktivní mapy sítě v čistém JavaScriptu jako náhrady za plugin WordPressu; mapa zobrazuje pobočky a počty poskytovatelů zdravotní péče podle zemí.
+- Dosažení skóre PageSpeed Insights pro desktop: 98 Performance, 97 Accessibility, 96 Best Practices a 100 SEO u nového webu v Astro.
+- Nasazení firemního webu ve WordPressu v kontejnerech Dockeru na vyhrazeném linuxovém serveru v DMZ, migrace mezi servery a správa provozu.
+- Vývoj a nasazení globálního systému evidence majetku (Global Inventory) na SharePointu, využívaného operativními týmy ve 12 zahraničních pobočkách.
+- Tvorba interaktivních interních rozhraní v JavaScriptu, HTML a CSS pro zaměstnance spravující obchodní data, reporting a provozní záznamy.
+- Automatizace onboardingu zaměstnanců, administrativních procesů a provozních požadavků pomocí integrace Power Automate a SharePointu.
+- Správa cloudových prostředí Azure a provádění SQL dotazů pro práci s podnikovými daty.
 Technologie: JavaScript, Astro, Azure Repos, Azure Pipelines, Azure Static Web Apps, Docker, Linux, HTML5, CSS3, SharePoint, Power Automate, SQL, WordPress, Git
 
 ### Specialista technické podpory (1C) · Ista Corporation s.r.o.
-*2018 - 2020 | Praha, Česká republika*
-- Poskytoval jsem podporu uživatelům podnikového softwaru 1C, řešil složitější problémy a pomáhal zajišťovat spolehlivý provoz systému.
+*2018 – 2020 | Praha, Česká republika*
+- Poskytování technické podpory pro podnikový software 1C, analýza komplexních uživatelských problémů a zajištění každodenní stability systému.
 
 ### Juniorní frontendový vývojář · HSI, spol. s r.o.
-*2017 - 2018 | Praha, Česká republika*
-- Podílel jsem se na vývoji webových aplikací. Vytvářel jsem prvky uživatelského rozhraní v JavaScriptu, HTML a CSS a pracoval s databázovými dotazy v SQL.
+*2017 – 2018 | Praha, Česká republika*
+- Podpora vývoje webových aplikací s využitím JavaScriptu, HTML, CSS a SQL; práce na implementaci uživatelského rozhraní a integraci databází.
 
 ### Dřívější manažerské a provozní zkušenosti
-*2008 - 2017*
-- Vedl jsem aukční dům Kleynod jako výkonný ředitel a znalec, koordinoval přípravy na UEFA Euro 2012 pro kyjevskou městskou správu, pracoval v maloobchodním prodeji v Official Ferrari Store a poskytoval technickou podporu ve společnosti Apple.
-
+*2008 – 2017*
+- Výkonný ředitel a znalec v aukčním domě „Kleynod“, hlavní specialista při koordinaci příprav na UEFA Euro 2012 na Kyjevské městské státní správě, maloobchodní prodej v Official Ferrari Store a technická podpora ve společnosti Apple.
 
 ## Vybrané webové projekty
 
 ### CupHere | Vlastní projekt v Reactu a TypeScriptu
-[Stránka před spuštěním](https://cuphere.com)
+[Stránka před spuštěním ↗](https://cuphere.com)
 
 Vytvořil jsem aplikaci pro vyhledávání a koordinaci setkání u kávy v okolí. Integroval jsem geolokaci, Supabase Auth, aktualizace setkání v reálném čase a automatizoval nasazování pomocí GitHub Actions. Při samostatném vývoji full-stack funkcí jsem využíval AI kódovací agenty (Antigravity, Codex, Claude Code) napříč prototypováním, refaktoringem a validací testů a výstupů.
 
-React · TypeScript · TanStack Query · Supabase · PostgreSQL
+React · TypeScript · Vite · React Hook Form · TanStack Query · Supabase · PostgreSQL · Supabase Auth · Realtime · RLS · PWA / Workbox · GitHub Actions · Hetzner
 
 ### Euro-Center · Modernizace firemního webu
-[euro-center.com](https://www.euro-center.com)
+[euro-center.com ↗](https://www.euro-center.com) · [Prozkoumat mapu ↗](https://www.euro-center.com/#our-offices)
 
-Převedl jsem firemní web z WordPressu provozovaného v Dockeru na web v Astro. Automatické nasazování přes Azure Pipelines do Azure Static Web Apps zjednodušilo správu webu a migrace přinesla lepší výkon a bezpečnost.
+Firemní web jsem převedl z WordPressu provozovaného v Dockeru na Astro s automatickým nasazováním do Azure Static Web Apps pomocí Azure Pipelines. Interaktivní mapu (Euro-Center Network a Medical Network) jsem přepracoval v čistém JavaScriptu jako náhradu za plugin pro WordPress.
 
 Technologie: Astro, Azure Repos, Azure Pipelines, Azure Static Web Apps, Docker, JavaScript, WordPress.
 
-### Gym Tracker · Záznam silového tréninku
-[GitHub](https://github.com/Svitovan/gym-tracker)
+### Gym Tracker · PWA pro silový trénink
+[Otevřít demo ↗](https://strong-sable-3c4cb9.netlify.app/) · [GitHub ↗](https://github.com/Svitovan/gym-tracker)
 
-Vytvořil jsem mobilní webovou aplikaci PWA pro záznam sérií, vah a opakování s časovačem pauz. Rozpracovaný trénink se ukládá do IndexedDB, takže v něm lze pokračovat po obnovení stránky. Service worker ukládá soubory aplikace do mezipaměti pro použití offline.
+Vytvořil jsem aplikaci pro silový trénink na telefonu umožňující záznam sérií, zátěže a opakování, zobrazení historie tréninků a časovač pauzy. Rozpracovaný trénink včetně času konce pauzy se ukládá do IndexedDB pro pokračování po obnovení stránky; service worker ukládá soubory aplikace pro použití offline.
 
 Technologie: TypeScript, Vite, IndexedDB, Service Worker.
 
 ### Achatina · Specializovaný e-shop
-[achatina.com.ua](https://www.achatina.com.ua)
+[achatina.com.ua ↗](https://www.achatina.com.ua)
 
-Navrhl a vytvořil jsem responzivní e-shop pro chovatele exotických šneků s katalogem produktů, filtrováním podle druhů, fotogaleriemi a poptávkovými formuláři s validací na straně klienta.
+Návrh a realizace responzivní B2C e-commerce platformy pro chov exotických šneků a terarijní potřeby. Vytvoření dynamické navigace v katalogu produktů, filtrace podle druhů, interaktivních multimediálních galerií, mobilního objednávkového procesu a klientské validace formulářů.
 
-Technologie: JavaScript, WordPress, HTML5, CSS3.
-
+Technologie: JavaScript, E-Commerce UX, Catalog & Filtering, WordPress / CMS, HTML5 / CSS3.
 
 ## Technické dovednosti
 
 - **Frontend:** React, TypeScript, JavaScript (ES6+), TanStack Query, Astro, HTML5, CSS3, Tailwind CSS, Bootstrap, WordPress, jQuery
 - **Backend a data:** Supabase, PostgreSQL, REST API, SQL, SharePoint
-- **DevOps a cloud:** Git, GitHub Actions, Docker, Linux, Bash, Azure Repos, Azure Pipelines, Azure Static Web Apps, PowerShell
+- **DevOps a infrastruktura:** Git, GitHub Actions, Docker, Linux, Bash, Azure Repos, Azure Pipelines, Azure Static Web Apps, PowerShell
 - **AI a automatizace:** AI-assisted development (Antigravity, Codex, Claude Code), agentní vývojové workflow, návrh promptů a validace výstupů, Power Automate, SharePoint Workflows
 
 ## Vzdělání
 
 ### České vysoké učení technické v Praze (ČVUT)
-*2009 - 2011*
+*2009 – 2011*
 Fakulta jaderná a fyzikálně inženýrská · Doktorské studium matematického inženýrství
 
 ### Národní technická univerzita Ukrajiny „Ihor Sikorsky KPI“
-*2003 - 2009*
-Fakulta chemického inženýrství · Magisterský titul v oboru technologie zpracování polymerů
+*2003 – 2009*
+Fakulta chemického inženýrství · Magisterský titul v technologii zpracování polymerů
 Diplom uznán Vysokou školou chemicko-technologickou v Praze (VŠCHT)
-
 
 ## Jazyky
 
