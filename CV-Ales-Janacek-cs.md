@@ -16,7 +16,7 @@ Jsem full-stack webový vývojář s více než šesti lety komerční praxe ve 
 ## Pracovní zkušenosti
 
 ### IT specialista – Frontendový vývojář · Euro-Center Holding SE
-*2020 – současnost | Praha, Česká republika*
+*2020 – 01/2027 | Praha, Česká republika*
 - Migrace firemního webu ([euro-center.com](https://www.euro-center.com)) do Astro, se správou verzí v Azure Repos a automatizovaným nasazením přes Azure Pipelines do Azure Static Web Apps.
 - Přepracování interaktivní mapy sítě v čistém JavaScriptu jako náhrady za plugin WordPressu; mapa zobrazuje pobočky a počty poskytovatelů zdravotní péče podle zemí.
 - Dosažení skóre PageSpeed Insights pro desktop: 98 Performance, 97 Accessibility, 96 Best Practices a 100 SEO u nového webu v Astro.

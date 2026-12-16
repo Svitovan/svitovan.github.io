@@ -53,7 +53,7 @@
             // Section 03: Experience
             experience_title: 'Work experience',
             exp1_role: 'IT Specialist – Frontend Developer',
-            exp1_date: '2020–Present<br />Prague, Czech Republic',
+            exp1_date: '2020–01/2027<br />Prague, Czech Republic',
             exp1_b1: 'Migrated the corporate website (<a href="https://www.euro-center.com" target="_blank" rel="noreferrer">euro-center.com</a>) to <strong>Astro</strong>, with source control in <strong>Azure Repos</strong> and automated deployment through <strong>Azure Pipelines</strong> to <strong>Azure Static Web Apps</strong>.',
             exp1_map: 'Rebuilt the interactive network map in vanilla JavaScript, replacing a WordPress plugin and displaying office locations and medical provider counts by country.',
             exp1_b2: 'Achieved desktop PageSpeed Insights scores of <strong>98 Performance</strong>, <strong>97 Accessibility</strong>, <strong>96 Best Practices</strong>, and <strong>100 SEO</strong> for the new Astro website.',
@@ -183,7 +183,7 @@
             // Section 03: Experience
             experience_title: 'Pracovní zkušenosti',
             exp1_role: 'IT specialista – Frontendový vývojář',
-            exp1_date: '2020–současnost<br />Praha, Česká republika',
+            exp1_date: '2020–01/2027<br />Praha, Česká republika',
             exp1_b1: 'Migrace firemního webu (<a href="https://www.euro-center.com" target="_blank" rel="noreferrer">euro-center.com</a>) do <strong>Astro</strong>, se správou verzí v <strong>Azure Repos</strong> a automatizovaným nasazením přes <strong>Azure Pipelines</strong> do <strong>Azure Static Web Apps</strong>.',
             exp1_map: 'Přepracování interaktivní mapy sítě v čistém JavaScriptu jako náhrady za plugin WordPressu; mapa zobrazuje pobočky a počty poskytovatelů zdravotní péče podle zemí.',
             exp1_b2: 'Dosažení skóre PageSpeed Insights pro desktop: <strong>98 Performance</strong>, <strong>97 Accessibility</strong>, <strong>96 Best Practices</strong> a <strong>100 SEO</strong> u nového webu v Astro.',

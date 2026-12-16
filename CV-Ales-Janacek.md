@@ -16,7 +16,7 @@ Full-stack web developer with 6+ years of commercial experience building corpora
 ## Work Experience
 
 ### IT Specialist – Frontend Developer · Euro-Center Holding SE
-*2020 – Present | Prague, Czech Republic*
+*2020 – 01/2027 | Prague, Czech Republic*
 - Migrated the corporate website ([euro-center.com](https://www.euro-center.com)) to Astro, with source control in Azure Repos and automated deployment through Azure Pipelines to Azure Static Web Apps.
 - Rebuilt the interactive network map in vanilla JavaScript, replacing a WordPress plugin and displaying office locations and medical provider counts by country.
 - Achieved desktop PageSpeed Insights scores of 98 Performance, 97 Accessibility, 96 Best Practices, and 100 SEO for the new Astro website.
