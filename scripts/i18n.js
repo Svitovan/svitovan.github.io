@@ -38,7 +38,7 @@
             summary_title: 'Professional summary',
             summary_lead: 'Full-stack web developer with 6+ years of commercial experience building corporate websites, internal applications, database-backed web apps, and workflow automations.',
             summary_p2: 'At Euro-Center, I migrated the corporate website to Astro and built an inventory system used across 12 international offices.',
-            summary_p3: 'I’m also building CupHere, a React and TypeScript app using geolocation and real-time updates, where I leverage AI coding agents and automated workflows to accelerate end-to-end delivery from architecture to deployment.',
+            summary_p3: 'I also built CupHere, a live React and TypeScript web app using geolocation and real-time updates, where I leverage AI coding agents and automated workflows to accelerate end-to-end delivery from architecture to deployment.',
 
             // Section 02: Skills
             skills_title: 'Technical skills',
@@ -104,9 +104,9 @@
             proj2_link: 'Visit achatina.com.ua <span aria-hidden="true">↗</span>',
             proj2_mockup_title: 'Visit achatina.com.ua (opens in new tab)',
 
-            cuphere_type: 'Independent product · Public release coming soon',
+            cuphere_type: 'Independent product · Live web app',
             cuphere_summary: 'Built a location-based web app for finding and coordinating nearby coffee meetups. Integrated geolocation, Supabase Auth, real-time meeting updates, and automated deployment with GitHub Actions. Applied AI coding agents (Antigravity, Codex, Claude Code) across prototyping, refactoring, and test/output validation to deliver full-stack features solo.',
-            cuphere_link: 'Pre-launch landing page',
+            cuphere_link: 'Open web app',
 
             // Section 05: Education
             education_title: 'Education',
@@ -168,7 +168,7 @@
             summary_title: 'Profesní profil',
             summary_lead: 'Jsem full-stack webový vývojář s více než šesti lety komerční praxe ve vývoji firemních webů, interních aplikací, webových aplikací napojených na databázi a automatizací pracovních postupů.',
             summary_p2: 'V Euro-Center jsem převedl firemní web na Astro a vytvořil systém evidence majetku, který využívá 12 poboček v různých zemích.',
-            summary_p3: 'Vyvíjím také CupHere, aplikaci v Reactu a TypeScriptu s geolokací a aktualizacemi v reálném čase, kde využívám AI kódovací agenty a automatizované workflow pro zrychlení dodávky od architektury až po nasazení.',
+            summary_p3: 'Vytvořil jsem také CupHere, veřejně dostupnou webovou aplikaci v Reactu a TypeScriptu s geolokací a aktualizacemi v reálném čase, kde využívám AI kódovací agenty a automatizované workflow pro zrychlení dodávky od architektury až po nasazení.',
 
             // Section 02: Skills
             skills_title: 'Technické dovednosti',
@@ -234,9 +234,9 @@
             proj2_link: 'Navštívit achatina.com.ua <span aria-hidden="true">↗</span>',
             proj2_mockup_title: 'Navštívit achatina.com.ua (otevře se v nové záložce)',
 
-            cuphere_type: 'Vlastní produkt · Veřejné spuštění se blíží',
+            cuphere_type: 'Vlastní produkt · Veřejná webová aplikace',
             cuphere_summary: 'Vytvořil jsem aplikaci pro vyhledávání a koordinaci setkání u kávy v okolí. Integroval jsem geolokaci, Supabase Auth, aktualizace setkání v reálném čase a automatizoval nasazování pomocí GitHub Actions. Při samostatném vývoji full-stack funkcí jsem využíval AI kódovací agenty (Antigravity, Codex, Claude Code) napříč prototypováním, refaktoringem a validací testů a výstupů.',
-            cuphere_link: 'Stránka před spuštěním',
+            cuphere_link: 'Otevřít webovou aplikaci',
 
             // Section 05: Education
             education_title: 'Vzdělání',

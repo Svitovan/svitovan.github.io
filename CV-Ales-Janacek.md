@@ -11,7 +11,7 @@ Prague, Czech Republic · Czech C1 · English C1
 
 ## Professional Summary
 
-Full-stack web developer with 6+ years of commercial experience building corporate websites, internal applications, database-backed web apps, and workflow automations. At Euro-Center, I migrated the corporate website to Astro and built an inventory system used across 12 international offices. I’m also building CupHere, a React and TypeScript app using geolocation and real-time updates, where I leverage AI coding agents and automated workflows to accelerate end-to-end delivery from architecture to deployment.
+Full-stack web developer with 6+ years of commercial experience building corporate websites, internal applications, database-backed web apps, and workflow automations. At Euro-Center, I migrated the corporate website to Astro and built an inventory system used across 12 international offices. I also built CupHere, a live React and TypeScript web app using geolocation and real-time updates, where I leverage AI coding agents and automated workflows to accelerate end-to-end delivery from architecture to deployment.
 
 ## Work Experience
 
@@ -42,7 +42,7 @@ Tech: JavaScript, Astro, Azure Repos, Azure Pipelines, Azure Static Web Apps, Do
 ## Selected Web Projects
 
 ### CupHere | Independent React & TypeScript project
-[Pre-launch landing page ↗](https://cuphere.com)
+[Open web app ↗](https://cuphere.com)
 
 Built a location-based web app for finding and coordinating nearby coffee meetups. Integrated geolocation, Supabase Auth, real-time meeting updates, and automated deployment with GitHub Actions. Applied AI coding agents (Antigravity, Codex, Claude Code) across prototyping, refactoring, and test/output validation to deliver full-stack features solo.
 

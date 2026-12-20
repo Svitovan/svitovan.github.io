@@ -11,7 +11,7 @@ Praha, Česká republika · čeština C1 · angličtina C1
 
 ## Profesní profil
 
-Jsem full-stack webový vývojář s více než šesti lety komerční praxe ve vývoji firemních webů, interních aplikací, webových aplikací napojených na databázi a automatizací pracovních postupů. V Euro-Center jsem převedl firemní web na Astro a vytvořil systém evidence majetku, který využívá 12 poboček v různých zemích. Vyvíjím také CupHere, aplikaci v Reactu a TypeScriptu s geolokací a aktualizacemi v reálném čase, kde využívám AI kódovací agenty a automatizované workflow pro zrychlení dodávky od architektury až po nasazení.
+Jsem full-stack webový vývojář s více než šesti lety komerční praxe ve vývoji firemních webů, interních aplikací, webových aplikací napojených na databázi a automatizací pracovních postupů. V Euro-Center jsem převedl firemní web na Astro a vytvořil systém evidence majetku, který využívá 12 poboček v různých zemích. Vytvořil jsem také CupHere, veřejně dostupnou webovou aplikaci v Reactu a TypeScriptu s geolokací a aktualizacemi v reálném čase, kde využívám AI kódovací agenty a automatizované workflow pro zrychlení dodávky od architektury až po nasazení.
 
 ## Pracovní zkušenosti
 
@@ -42,7 +42,7 @@ Technologie: JavaScript, Astro, Azure Repos, Azure Pipelines, Azure Static Web A
 ## Vybrané webové projekty
 
 ### CupHere | Vlastní projekt v Reactu a TypeScriptu
-[Stránka před spuštěním ↗](https://cuphere.com)
+[Otevřít webovou aplikaci ↗](https://cuphere.com)
 
 Vytvořil jsem aplikaci pro vyhledávání a koordinaci setkání u kávy v okolí. Integroval jsem geolokaci, Supabase Auth, aktualizace setkání v reálném čase a automatizoval nasazování pomocí GitHub Actions. Při samostatném vývoji full-stack funkcí jsem využíval AI kódovací agenty (Antigravity, Codex, Claude Code) napříč prototypováním, refaktoringem a validací testů a výstupů.
 
