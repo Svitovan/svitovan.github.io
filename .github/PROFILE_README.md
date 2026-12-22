@@ -16,7 +16,7 @@
 
 Full-Stack Web Developer with **6+ years of commercial experience** building, automating, and supporting corporate websites, internal web applications, and cloud-backed business systems. Based in **Prague, Czech Republic**.
 
-- ☕ **CupHere (Independent Product):** Building a location-based **React & TypeScript** web app for coordinating nearby coffee meetups with geolocation, Supabase Auth, real-time updates, RLS, PWA/Workbox, and automated GitHub Actions deployment, leveraging AI coding agents across prototyping, refactoring, and validation.
+- ☕ **CupHere (Live Product):** Built and launched a live location-based **React & TypeScript** web app ([cuphere.com](https://cuphere.com)) for coordinating nearby coffee meetups with geolocation, Supabase Auth, real-time updates, RLS, PWA/Workbox, and automated GitHub Actions deployment, leveraging AI coding agents across prototyping, refactoring, and validation.
 - 🚀 **Corporate Cloud Modernization:** Migrated the corporate website ([Euro-Center Holding SE](https://www.euro-center.com)) from Dockerized WordPress to **Astro**, with source control in **Azure Repos** and automated deployment through **Azure Pipelines** to **Azure Static Web Apps**; rebuilt the interactive network map in vanilla JavaScript (`Euro-Center Network` & `Medical Network`) and achieved desktop PageSpeed scores of **98 Performance**, **97 Accessibility**, **96 Best Practices**, and **100 SEO**.
 - 🐳 **Infrastructure & Containerization:** Containerized the corporate WordPress platform using **Docker** on a dedicated Linux server in the **DMZ**, migrated it between servers, and maintained the hosting environment.
 - ⚙️ **Enterprise Automation:** Built a SharePoint-based Global Inventory System adopted across 12 international offices and automated employee onboarding and operational workflows via Power Automate.
@@ -77,7 +77,7 @@ Full-Stack Web Developer with **6+ years of commercial experience** building, au
 ### 🌟 Featured Repositories & Highlights
 
 - 🌐 [**svitovan.github.io**](https://github.com/Svitovan/svitovan.github.io) — Personal bilingual (`EN`/`CS`) portfolio & ATS-friendly CV featuring Dark Mode, responsive WebP optimization, automated CI/CD pipeline, and Schema.org linked data graph.
-- ☕ [**CupHere**](https://cuphere.com) — Location-based React & TypeScript app with geolocation, Supabase Auth, Realtime, PostgreSQL/RLS, and PWA support.
+- ☕ [**CupHere**](https://cuphere.com) — Live location-based React & TypeScript web app with geolocation, Supabase Auth, Realtime, PostgreSQL/RLS, and PWA support.
 - 🏢 [**Euro-Center Holding SE**](https://www.euro-center.com) — Corporate platform modernization from Dockerized WordPress to Astro deployed via Azure Pipelines to Azure Static Web Apps, with vanilla JS interactive maps.
 - 🏋️ [**Gym Tracker**](https://github.com/Svitovan/gym-tracker) — Mobile-first strength-training PWA built with TypeScript, Vite, IndexedDB, and Service Worker ([Live Demo](https://strong-sable-3c4cb9.netlify.app/)).
 - 🐌 [**Achatina E-Commerce Store**](https://www.achatina.com.ua) — Specialized B2C online shop with dynamic species catalog, category filtering, and mobile-optimized ordering workflows.

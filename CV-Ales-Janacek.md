@@ -41,7 +41,7 @@ Tech: JavaScript, Astro, Azure Repos, Azure Pipelines, Azure Static Web Apps, Do
 
 ## Selected Web Projects
 
-### CupHere | Independent React & TypeScript project
+### CupHere | Live React & TypeScript web app
 [Open web app ↗](https://cuphere.com)
 
 Built a location-based web app for finding and coordinating nearby coffee meetups. Integrated geolocation, Supabase Auth, real-time meeting updates, and automated deployment with GitHub Actions. Applied AI coding agents (Antigravity, Codex, Claude Code) across prototyping, refactoring, and test/output validation to deliver full-stack features solo.

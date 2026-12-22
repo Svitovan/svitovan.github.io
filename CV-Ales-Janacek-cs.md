@@ -41,7 +41,7 @@ Technologie: JavaScript, Astro, Azure Repos, Azure Pipelines, Azure Static Web A
 
 ## Vybrané webové projekty
 
-### CupHere | Vlastní projekt v Reactu a TypeScriptu
+### CupHere | Veřejná webová aplikace v Reactu a TypeScriptu
 [Otevřít webovou aplikaci ↗](https://cuphere.com)
 
 Vytvořil jsem aplikaci pro vyhledávání a koordinaci setkání u kávy v okolí. Integroval jsem geolokaci, Supabase Auth, aktualizace setkání v reálném čase a automatizoval nasazování pomocí GitHub Actions. Při samostatném vývoji full-stack funkcí jsem využíval AI kódovací agenty (Antigravity, Codex, Claude Code) napříč prototypováním, refaktoringem a validací testů a výstupů.
