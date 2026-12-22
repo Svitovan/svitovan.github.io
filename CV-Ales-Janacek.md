@@ -11,7 +11,7 @@ Prague, Czech Republic · Czech C1 · English C1
 
 ## Professional Summary
 
-Full-stack web developer with 6+ years of commercial experience building corporate websites, internal applications, database-backed web apps, and workflow automations. At Euro-Center, I migrated the corporate website to Astro and built an inventory system used across 12 international offices. I also built CupHere, a live React and TypeScript web app using geolocation and real-time updates, where I leverage AI coding agents and automated workflows to accelerate end-to-end delivery from architecture to deployment.
+Full-stack web developer with 6+ years of commercial experience building, automating, and supporting corporate websites, internal web applications, and cloud-backed business systems. At Euro-Center, I migrated the corporate website to Astro, built a SharePoint inventory system used across 12 international offices, and supported enterprise platforms and Azure/SQL operations. I also built CupHere, a live React, TypeScript, and Supabase web app with geolocation and real-time updates, using AI coding agents to accelerate end-to-end delivery from architecture to deployment.
 
 ## Work Experience
 
@@ -24,8 +24,8 @@ Full-stack web developer with 6+ years of commercial experience building corpora
 - Developed and deployed a SharePoint-based Global Inventory system adopted by operational teams across 12 international offices.
 - Built interactive internal interfaces with JavaScript, HTML, and CSS for corporate employees managing business data, reporting, and operational records.
 - Automated employee onboarding, administrative workflows, and operational requests using Power Automate and SharePoint integration.
-- Administered Azure environments and executed SQL queries for business data operations.
-Tech: JavaScript, Astro, Azure Repos, Azure Pipelines, Azure Static Web Apps, Docker, Linux, HTML5, CSS3, SharePoint, Power Automate, SQL, WordPress, Git
+- Administered Azure environments, executed SQL queries for business data operations, and provided technical support and troubleshooting for internal web applications and enterprise platforms, including Genesys and GoTrex (Claims and Policy System).
+Tech: JavaScript, Astro, Azure Repos, Azure Pipelines, Azure Static Web Apps, Docker, Linux, HTML5, CSS3, SharePoint, Power Automate, SQL, WordPress, Git, Genesys, GoTrex
 
 ### Technical Support Specialist (1C) · Ista Corporation s.r.o.
 *2018 – 2020 | Prague, Czech Republic*

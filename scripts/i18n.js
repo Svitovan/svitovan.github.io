@@ -36,9 +36,9 @@
 
             // Section 01: Summary
             summary_title: 'Professional summary',
-            summary_lead: 'Full-stack web developer with 6+ years of commercial experience building corporate websites, internal applications, database-backed web apps, and workflow automations.',
-            summary_p2: 'At Euro-Center, I migrated the corporate website to Astro and built an inventory system used across 12 international offices.',
-            summary_p3: 'I also built CupHere, a live React and TypeScript web app using geolocation and real-time updates, where I leverage AI coding agents and automated workflows to accelerate end-to-end delivery from architecture to deployment.',
+            summary_lead: 'Full-stack web developer with 6+ years of commercial experience building, automating, and supporting corporate websites, internal web applications, and cloud-backed business systems.',
+            summary_p2: 'At Euro-Center, I migrated the corporate website to Astro, built a SharePoint inventory system used across 12 international offices, and supported enterprise platforms and Azure/SQL operations.',
+            summary_p3: 'I also built CupHere, a live React, TypeScript, and Supabase web app with geolocation and real-time updates, using AI coding agents to accelerate end-to-end delivery from architecture to deployment.',
 
             // Section 02: Skills
             skills_title: 'Technical skills',
@@ -61,7 +61,7 @@
             exp1_b4: 'Developed and deployed a SharePoint-based Global Inventory system adopted by operational teams across 12 international offices.',
             exp1_b5: 'Built interactive internal interfaces with JavaScript, HTML, and CSS for corporate employees managing business data, reporting, and operational records.',
             exp1_b6: 'Automated employee onboarding, administrative workflows, and operational requests using Power Automate and SharePoint integration.',
-            exp1_b7: 'Administered Azure environments and executed SQL queries for business data operations.',
+            exp1_b7: 'Administered Azure environments, executed SQL queries for business data operations, and provided technical support and troubleshooting for internal web applications and enterprise platforms, including Genesys and GoTrex (Claims and Policy System).',
 
             exp2_role: 'Technical Support Specialist (1C)',
             exp2_date: '2018–2020<br />Prague, Czech Republic',
@@ -166,9 +166,9 @@
 
             // Section 01: Summary
             summary_title: 'Profesní profil',
-            summary_lead: 'Jsem full-stack webový vývojář s více než šesti lety komerční praxe ve vývoji firemních webů, interních aplikací, webových aplikací napojených na databázi a automatizací pracovních postupů.',
-            summary_p2: 'V Euro-Center jsem převedl firemní web na Astro a vytvořil systém evidence majetku, který využívá 12 poboček v různých zemích.',
-            summary_p3: 'Vytvořil jsem také CupHere, veřejně dostupnou webovou aplikaci v Reactu a TypeScriptu s geolokací a aktualizacemi v reálném čase, kde využívám AI kódovací agenty a automatizované workflow pro zrychlení dodávky od architektury až po nasazení.',
+            summary_lead: 'Full-stack webový vývojář s více než 6 lety komerční praxe ve vývoji, automatizaci a technické podpoře firemních webů, interních webových aplikací a podnikových systémů.',
+            summary_p2: 'V Euro-Center jsem převedl firemní web na Astro, vytvořil systém evidence majetku v SharePointu pro 12 zahraničních poboček a zajišťoval podporu firemních platforem i správu Azure a SQL.',
+            summary_p3: 'Vytvořil jsem také CupHere, veřejně dostupnou aplikaci v Reactu, TypeScriptu a Supabase s geolokací a aktualizacemi v reálném čase, při jejímž vývoji využívám AI kódovací agenty pro zrychlení dodávky od architektury po nasazení.',
 
             // Section 02: Skills
             skills_title: 'Technické dovednosti',
@@ -191,7 +191,7 @@
             exp1_b4: 'Vývoj a nasazení globálního systému evidence majetku (Global Inventory) na SharePointu, využívaného operativními týmy ve 12 zahraničních pobočkách.',
             exp1_b5: 'Tvorba interaktivních interních rozhraní v JavaScriptu, HTML a CSS pro zaměstnance spravující obchodní data, reporting a provozní záznamy.',
             exp1_b6: 'Automatizace onboardingu zaměstnanců, administrativních procesů a provozních požadavků pomocí integrace Power Automate a SharePointu.',
-            exp1_b7: 'Správa cloudových prostředí Azure a provádění SQL dotazů pro práci s podnikovými daty.',
+            exp1_b7: 'Správa cloudových prostředí Azure, provádění SQL dotazů pro práci s podnikovými daty, technická podpora a řešení problémů u interních webových aplikací a firemních platforem, včetně Genesys a GoTrex (Claims and Policy System).',
 
             exp2_role: 'Specialista technické podpory (1C)',
             exp2_date: '2018–2020<br />Praha, Česká republika',

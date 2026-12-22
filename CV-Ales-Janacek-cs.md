@@ -11,7 +11,7 @@ Praha, Česká republika · čeština C1 · angličtina C1
 
 ## Profesní profil
 
-Jsem full-stack webový vývojář s více než šesti lety komerční praxe ve vývoji firemních webů, interních aplikací, webových aplikací napojených na databázi a automatizací pracovních postupů. V Euro-Center jsem převedl firemní web na Astro a vytvořil systém evidence majetku, který využívá 12 poboček v různých zemích. Vytvořil jsem také CupHere, veřejně dostupnou webovou aplikaci v Reactu a TypeScriptu s geolokací a aktualizacemi v reálném čase, kde využívám AI kódovací agenty a automatizované workflow pro zrychlení dodávky od architektury až po nasazení.
+Full-stack webový vývojář s více než 6 lety komerční praxe ve vývoji, automatizaci a technické podpoře firemních webů, interních webových aplikací a podnikových systémů. V Euro-Center jsem převedl firemní web na Astro, vytvořil systém evidence majetku v SharePointu pro 12 zahraničních poboček a zajišťoval podporu firemních platforem i správu Azure a SQL. Vytvořil jsem také CupHere, veřejně dostupnou aplikaci v Reactu, TypeScriptu a Supabase s geolokací a aktualizacemi v reálném čase, při jejímž vývoji využívám AI kódovací agenty pro zrychlení dodávky od architektury po nasazení.
 
 ## Pracovní zkušenosti
 
@@ -24,8 +24,8 @@ Jsem full-stack webový vývojář s více než šesti lety komerční praxe ve 
 - Vývoj a nasazení globálního systému evidence majetku (Global Inventory) na SharePointu, využívaného operativními týmy ve 12 zahraničních pobočkách.
 - Tvorba interaktivních interních rozhraní v JavaScriptu, HTML a CSS pro zaměstnance spravující obchodní data, reporting a provozní záznamy.
 - Automatizace onboardingu zaměstnanců, administrativních procesů a provozních požadavků pomocí integrace Power Automate a SharePointu.
-- Správa cloudových prostředí Azure a provádění SQL dotazů pro práci s podnikovými daty.
-Technologie: JavaScript, Astro, Azure Repos, Azure Pipelines, Azure Static Web Apps, Docker, Linux, HTML5, CSS3, SharePoint, Power Automate, SQL, WordPress, Git
+- Správa cloudových prostředí Azure, provádění SQL dotazů pro práci s podnikovými daty, technická podpora a řešení problémů u interních webových aplikací a firemních platforem, včetně Genesys a GoTrex (Claims and Policy System).
+Technologie: JavaScript, Astro, Azure Repos, Azure Pipelines, Azure Static Web Apps, Docker, Linux, HTML5, CSS3, SharePoint, Power Automate, SQL, WordPress, Git, Genesys, GoTrex
 
 ### Specialista technické podpory (1C) · Ista Corporation s.r.o.
 *2018 – 2020 | Praha, Česká republika*

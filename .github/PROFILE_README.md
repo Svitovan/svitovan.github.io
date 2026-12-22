@@ -14,7 +14,7 @@
 
 ### 👨‍💻 About Me
 
-Full-Stack Web Developer with **6+ years of commercial experience** delivering corporate web platforms, internal applications, database-backed web apps, and workflow automations. Based in **Prague, Czech Republic**.
+Full-Stack Web Developer with **6+ years of commercial experience** building, automating, and supporting corporate websites, internal web applications, and cloud-backed business systems. Based in **Prague, Czech Republic**.
 
 - ☕ **CupHere (Independent Product):** Building a location-based **React & TypeScript** web app for coordinating nearby coffee meetups with geolocation, Supabase Auth, real-time updates, RLS, PWA/Workbox, and automated GitHub Actions deployment, leveraging AI coding agents across prototyping, refactoring, and validation.
 - 🚀 **Corporate Cloud Modernization:** Migrated the corporate website ([Euro-Center Holding SE](https://www.euro-center.com)) from Dockerized WordPress to **Astro**, with source control in **Azure Repos** and automated deployment through **Azure Pipelines** to **Azure Static Web Apps**; rebuilt the interactive network map in vanilla JavaScript (`Euro-Center Network` & `Medical Network`) and achieved desktop PageSpeed scores of **98 Performance**, **97 Accessibility**, **96 Best Practices**, and **100 SEO**.
